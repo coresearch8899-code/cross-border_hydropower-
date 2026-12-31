@@ -1,0 +1,13 @@
+2026-12-31 10:52 Python 3.13.7 Windows AMD64
+numpy 2.3.3, pandas 2.3.2, scipy 1.16.2, statsmodels 0.14.5, matplotlib 3.10.7
+EPPO tables: using the included data/eppo_monthly.csv
+02b_hongsa         done at     5 s
+03_dataset         done at     7 s
+04_robust          done at    29 s
+05_annual_joint    done at    37 s
+10_portfolio       done at    37 s
+06_derived         done at    41 s
+08_uncertainty     done at    47 s
+09_rain_quality    done at    47 s
+07_figures         done at    57 s
+5621 values compared with data/reference, 0 differ

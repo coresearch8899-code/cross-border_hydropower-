@@ -1,0 +1,28 @@
+{
+ "2023": {
+  "rows": 8783,
+  "rows_outside_year": 24,
+  "duplicate_timestamps": 0,
+  "malaysia_blank_rows": 5635,
+  "hours_expected": 8760,
+  "hours_with_data": {
+   "hongsa_gwh": 8759,
+   "malaysia_gwh": 8759,
+   "laogrid_imp_gwh": 8759,
+   "laogrid_exp_gwh": 8759
+  }
+ },
+ "2024": {
+  "rows": 8806,
+  "rows_outside_year": 24,
+  "duplicate_timestamps": 0,
+  "malaysia_blank_rows": 3721,
+  "hours_expected": 8784,
+  "hours_with_data": {
+   "hongsa_gwh": 8781,
+   "malaysia_gwh": 8781,
+   "laogrid_imp_gwh": 8781,
+   "laogrid_exp_gwh": 8781
+  }
+ }
+}

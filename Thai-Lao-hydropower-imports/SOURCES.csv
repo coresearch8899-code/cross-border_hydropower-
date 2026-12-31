@@ -1,0 +1,33 @@
+file,source,licence or terms,sha256
+raw/bunnak/system_2023.csv,"https://doi.org/10.5281/zenodo.17109911 (Bunnak, 2025)",CC BY 4.0,b33e9cbf3f87ae65fb284064c1c199184e88292835742ab89146412396080177
+raw/bunnak/system_2024.csv,"https://doi.org/10.5281/zenodo.17109911 (Bunnak, 2025)",CC BY 4.0,dea8854f7219a0212241c8c2188ab14cf4f8099fa5e3fb5dbe2523548cf0f419
+raw/chirps_monthly.csv,https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.html (CHIRPS v2.0),public domain (CHC),2f5b2496281aa5727863ca15572cd330ae891b96fb2445907ee041a5f80e79f5
+raw/ghcn_LAM00048930.csv,"GHCN-Daily, https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily","NOAA NCEI, see provider terms",cfc77f1817167ded92ccd983fbb3d1aa3dec00ff5c3de1522636dc39e044159c
+raw/ghcn_LAM00048938.csv,"GHCN-Daily, https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily","NOAA NCEI, see provider terms",264da10cf9a76512f39314d36649b9480ab3e947612350f8119afad3ea441722
+raw/ghcn_LAM00048940.csv,"GHCN-Daily, https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily","NOAA NCEI, see provider terms",5c39aba74573cc3bd0665d30f80254b211b237b15d143671143f2dbf54da864e
+raw/ghcn_LAM00048946.csv,"GHCN-Daily, https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily","NOAA NCEI, see provider terms",f311ee7f4bb4a9dfd8a9eb80d09f605ee9a94950d68103410e8b0692afaf1707
+raw/ghcn_LAM00048948.csv,"GHCN-Daily, https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily","NOAA NCEI, see provider terms",b821fd8664a29f87624fd532b9c380f0e859a182278246670ccf77a0c18c2184
+raw/ghcn_TH000048300.csv,"GHCN-Daily, https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily","NOAA NCEI, see provider terms",b7042cf5702d308dc98702e3d11704007c4e1b69a6733d168d30308c33500f5b
+raw/ghcn_TH000048327.csv,"GHCN-Daily, https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily","NOAA NCEI, see provider terms",01abf882e2f345a0b9605560c0fae43ddf8d04e7211b628e11fa7779ba559481
+raw/ghcn_TH000048328.csv,"GHCN-Daily, https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily","NOAA NCEI, see provider terms",b19614f8aba2acd230c2fbbfd9560a5380b2e478cb193d59939bef9e7fca3162
+raw/ghcn_TH000048330.csv,"GHCN-Daily, https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily","NOAA NCEI, see provider terms",ccccd03dbf45d8ad64f0bad70a0deee630db4332eed0027613b260226634b1e2
+raw/ghcn_TH000048331.csv,"GHCN-Daily, https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily","NOAA NCEI, see provider terms",a99123d2b9073d049bbcccb50e6816686be6ed0e93698b950b4177648c930644
+raw/ghcn_TH000048351.csv,"GHCN-Daily, https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily","NOAA NCEI, see provider terms",0e757c41c72920c879a2d7d61f7342e10c9c090761e064513189246724c4ce82
+raw/ghcn_TH000048353.csv,"GHCN-Daily, https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily","NOAA NCEI, see provider terms",5e143fc11bc3febd53508d658273ffd4f68884f423b06ccc70a1aa856b390380
+raw/ghcn_TH000048356.csv,"GHCN-Daily, https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily","NOAA NCEI, see provider terms",f24d6fa9d3af9192be7693f436f9d85299e0b8c8ef1b94879768255020365e7f
+raw/ghcn_TH000048376.csv,"GHCN-Daily, https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily","NOAA NCEI, see provider terms",4b6f172eae541150ff02c7b3c529df02a840e79e70194eaec1e6802ef65b1814
+raw/ghcn_TH000048381.csv,"GHCN-Daily, https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily","NOAA NCEI, see provider terms",12328b3c138cc4ef6b3f60cebd577921f22d034fde95177152576a4f243de7d3
+raw/ghcn_TH000048450.csv,"GHCN-Daily, https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily","NOAA NCEI, see provider terms",577d4505e22bace24343dd1ec8547ce513e6638e6f8351003738d78ba000e22f
+raw/gpcc_monthly.csv,https://iridl.ldeo.columbia.edu/SOURCES/.WCRP/.GCOS/.GPCC/.FDP/.version2018/.0p25/.prcp/,"DWD/GPCC, see provider terms",7775ec60ab6897181507a931989e24c7fc1e964d005cde4d1a96f6cfd97e6b27
+raw/gsod_daily.csv,https://www.ncei.noaa.gov/data/global-summary-of-the-day/access/{year}/{station}099999.csv,"NOAA NCEI, see provider terms",f347ec83efcf5486c95223f2655954561a3c544d5b4e74678021b04c91862449
+raw/ne/c.geojson,"Natural Earth, https://www.naturalearthdata.com",public domain,3e458fc036ad0a66411f2c1e6cac49c5d7bfb81cb1123bc513b22511a2b7fdeb
+raw/ne/r.geojson,"Natural Earth, https://www.naturalearthdata.com",public domain,f286e0ce978fde999ca2d7a78c764be08542e19b63cded52b05c12d5173ccc51
+raw/nino34.txt,"NOAA Physical Sciences Laboratory, Nino 3.4 index","NOAA, see provider terms",1210f88fb9e281b3f1adf180b2238509d0d98b7ba0e88dd12b7e97ab7ee86fea
+raw/precl_monthly.csv,https://iridl.ldeo.columbia.edu/SOURCES/.NOAA/.NCEP/.CPC/.PRECL/.v1p0/.deg0p5/.rain/,"NOAA CPC, see provider terms",2527d78ff031a32e1c1ca30aa38790e744b117b0fb21dc171603278b0fb129e4
+raw/rain_daily.csv,"ERA5 via Open-Meteo, s3://openmeteo/data/copernicus_era5/precipitation/",Copernicus licence; Open-Meteo CC BY 4.0,a6a23bc95f32986f5441643a218979a8dddc654e63824e18983800c1f5ed4997
+raw/eppo/T05_02_01.xls (not included),https://www.eppo.go.th/wp-content/uploads/2026/04/T05_02_01.xls,"EPPO, see provider terms",69fd657050439d81cbe5cdd80346faa2aa712bc07a1139e89b312e57c2553732
+raw/eppo/T05_02_01-1.xls (not included),https://www.eppo.go.th/wp-content/uploads/2026/04/T05_02_01-1.xls,"EPPO, see provider terms",db42d7e61dadae7ce17271d8b39775b635f338aa3051dc79ea30c68ae76b1530
+raw/eppo/T05_02_02.xls (not included),https://www.eppo.go.th/wp-content/uploads/2026/04/T05_02_02.xls,"EPPO, see provider terms",cc73042fb1db1842b24a22721e5986e5815fc8543dcfbab8632ed9ad49fbc34e
+raw/eppo/T05_02_02-1.xls (not included),https://www.eppo.go.th/wp-content/uploads/2026/04/T05_02_02-1.xls,"EPPO, see provider terms",1134c5f82b2d5a77f2ffaca3da0bed5745680dd01769759c1558f063b641cf0a
+raw/eppo/T05_05_01.xls (not included),https://www.eppo.go.th/wp-content/uploads/2026/04/T05_05_01.xls,"EPPO, see provider terms",a98b339b6b82ae06404a83da4cb9ae68c0ac0e5360d33329ae64f920ed98a0ae
+raw/eppo/T05_05_02.xls (not included),https://www.eppo.go.th/wp-content/uploads/2026/04/T05_05_02.xls,"EPPO, see provider terms",8cc6013dd681bb5b3a51a99a5e4c51705f44fcca5ae178c48c6cdfa51da90e02

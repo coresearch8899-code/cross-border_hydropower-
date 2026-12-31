@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or these data, please cite the article and this repository."
+title: "Thai-Lao hydropower imports and shared drought (code, processed data and results)"
+version: 1.0.0
+date-released: 2026-12-31
+license: MIT
+repository-code: "https://github.com/coresearch8899-code/Thai-Lao-hydropower-imports"
+authors:
+  - family-names: "Saengsuwan"
+    given-names: "Thanapon"
+    affiliation: "Chiang Rai Rajabhat University"
+    orcid: "https://orcid.org/0000-0003-1283-5454"
+preferred-citation:
+  type: unpublished
+  title: "When cross-border hydropower imports fail to hedge drought risk: Empirical evidence from Thailand's electricity trade"
+  authors:
+    - family-names: "Saengsuwan"
+      given-names: "Thanapon"
+      affiliation: "Chiang Rai Rajabhat University"
+      orcid: "https://orcid.org/0000-0003-1283-5454"
+  notes: "Prepared for submission to Energy Policy"
